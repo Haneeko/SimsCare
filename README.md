@@ -12,3 +12,6 @@ SimsCare is a free, non-commercial Windows utility for maintaining The Sims 4 an
 Planned integration will use the authorized CurseForge API and respect creators' distribution preferences. SimsCare will not rehost mod files or bypass paid access.
 
 The application is currently in private testing. This repository contains public project documentation; the application source code is not published.
+
+## AI-assisted development
+SimsCare is developed entirely with the assistance of AI, including code generation, debugging, and documentation. The project owner defines the requirements, directs development, and tests the application.
